@@ -8,8 +8,7 @@ swagger 세팅 과정에서 응답에 대한 문서화를 하기 위해 커스�
 
 해당 문제를 해결하기 위해 에러 응답 데코레이터를 수정해야 했습니다.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b15bb60d-c1d2-4de0-b86e-947d5adedb99/7374f69e-ef37-4205-80fe-bc65f1610424/image.png)
-
+<img width="890" alt="image" src="https://github.com/user-attachments/assets/cbeb65f0-ddbc-46c6-9e2f-2281707186a4">
 > 400 code에 대해 bad request, user not found 에러가 등록되어있음에도 하나만 보이는 모습
 > 
 
@@ -136,4 +135,4 @@ async test() {
 
 ### 결과
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b15bb60d-c1d2-4de0-b86e-947d5adedb99/37b6c0a2-ef33-4201-9ace-5bbd4dbe6f87/image.png)
+<img width="846" alt="image" src="https://github.com/user-attachments/assets/16bbb8db-a1ef-46f6-832f-400e8e5f9c7e">
