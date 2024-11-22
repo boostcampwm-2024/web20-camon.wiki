@@ -2,7 +2,7 @@
 
 shadcn/ui에서 select를 갖고 와서 화질 조정 버튼을 구현하고 커밋하려는 순간 다음과 같은 에러들이 발생했다. 
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b15bb60d-c1d2-4de0-b86e-947d5adedb99/8c91928f-8592-4f6c-bbb0-be43c999d27c/image.png)
+![image](https://github.com/user-attachments/assets/2170f302-f5ec-4ad6-8f33-6d8c6bbdf909)
 
 `pre-commit`에 설정되어 있는 ESLint가 돌아가다가 에러가 난건데, 오류 메시지를 보니 props에서 문제가 있었던 것 같다. 
 
