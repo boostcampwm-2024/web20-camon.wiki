@@ -1,4 +1,4 @@
-![Pasted image 20241117010435.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b15bb60d-c1d2-4de0-b86e-947d5adedb99/5c054f5b-df08-42fa-b7f0-d6f1d7987c09/Pasted_image_20241117010435.png)
+![image](https://github.com/user-attachments/assets/b89a78f9-d359-467d-a6e8-d0f000f7370d)
 
 현재 도커 이미지 하나 하나가 다 500MB가 넘으며, media 서버는 거의 1GB에 달하고 있다. 현재 파일 크기가 너무 커서 git action으로 media 서버를 배포하면 빌드하는데만 시간이 5분 이상 걸리고 있다. 때문에 빌드 시간 단축을 위해서 최적화의 필요성을 느꼈다.
 
@@ -74,4 +74,4 @@ CMD ["node", "dist/main.js"]
 빌드 단계에서는 빌드 도구와 개발 의존성을 포함한 환경에서 애플리케이션을 빌드하고, 실행 단계에서는 빌드된 결과물과 실행에 필요한 파일들만 가져와 실행 환경을 구성해준다.
 이렇게 하면 최종 이미지에서 불필요한 파일과 개발 의존성을 제거할 수 있어 이미지 크기를 대폭 줄일 수 있다.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b15bb60d-c1d2-4de0-b86e-947d5adedb99/788b6c26-6424-4988-8874-e730b8eb4237/image.png)
+<img width="1452" alt="image" src="https://github.com/user-attachments/assets/3d1701f3-d7fd-4c74-9c15-ce72f25f49dd">
