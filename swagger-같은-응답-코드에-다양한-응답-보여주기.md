@@ -9,8 +9,8 @@ swagger 세팅 과정에서 응답에 대한 문서화를 하기 위해 커스�
 해당 문제를 해결하기 위해 에러 응답 데코레이터를 수정해야 했습니다.
 
 <img width="890" alt="image" src="https://github.com/user-attachments/assets/cbeb65f0-ddbc-46c6-9e2f-2281707186a4">
+
 > 400 code에 대해 bad request, user not found 에러가 등록되어있음에도 하나만 보이는 모습
-> 
 
 # 해결 과정
 
