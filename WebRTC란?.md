@@ -14,21 +14,13 @@
         - **Host Candidate**: 한 집이나 같은 오피스와 같이 **동일 네트워크**에 속한 경우이다. 사설 IP와 포트로 연결할 수 있다.
         - **Server Reflexive Candidate**: **다른 공인 IP 환경**에서 **STUN 서버**로 공인 IP 주소와 포트 번호를 얻어 연결.
             
-            <aside>
-            💡
-            
-            - **NAT**: 여러 장치가 하나의 공인 IP 주소를 통해 인터넷에 접속하는 것.
-            - **STUN 서버**: 클라이언트가 요청을 보내면 공인 IP 주소와 포트 번호를 응답해주는 서버.
-            </aside>
+                - NAT: 여러 장치가 하나의 공인 IP 주소를 통해 인터넷에 접속하는 것.
+              
+                - STUN 서버: 클라이언트가 요청을 보내면 공인 IP 주소와 포트 번호를 응답해주는 서버.
             
         - **Relay Candidate**: 방화벽이나 복잡한 네트워크 환경에서는 **TURN 서버**를 통해 통신. 이 경우에는 추가적인 경로를 거치게 되므로 지연 시간이 증가하고, 비용 또한 발생하게 되므로 마지막 옵션으로만 사용된다.
             
-            <aside>
-            💡
-            
-            - **TURN 서버**: 클라이언트들은 TURN 서버를 가운데 두고, 이를 통해 소통하게 된다.
-            </aside>
-            
+                - TURN 서버: 클라이언트들은 TURN 서버를 가운데 두고, 이를 통해 소통하게 된다.
     
     각 클라이언트들은 각자 가용한 ICE Candidate 정보를 SDP에 포함시켜 상대방에게 전달한다. 이를 통해 서로가 무엇으로, 그리고 어떻게 소통할 수 있는지 확인한 다음, 가장 최선의 방법을 선택하여 연결을 설정하고, 본격적으로 P2P 소통을 시작하게 된다. 
     
@@ -37,10 +29,7 @@
 
 연결된 이후에는 주로 **SRTP**와 **SCTP** 중 소통의 특성과 용도에 맞는 프로토콜을 사용하여 데이터를 전송하게 된다. 
 
-<aside>
-💡
-
-WebRTC에서 이루어지는 소통은 주로 화상통화나 음성통화와 같은 것이기 때문에 **SRTP**와 **SCTP**는 정보의 신뢰성을 보장하기 위한 TCP보다는 빠른 대용량 전송에 적합한 **UDP 기반**으로 되어 있다.
+    WebRTC에서 이루어지는 소통은 주로 화상통화나 음성통화와 같은 것이기 때문에 **SRTP**와 **SCTP**는 정보의 신뢰성을 보장하기 위한 TCP보다는 빠른 대용량 전송에 적합한 **UDP 기반**으로 되어 있다.
 
 - **SRTP (Secure Real-time Transport Protocol)**
     
@@ -84,9 +73,7 @@ WebRTC에서 이루어지는 소통은 주로 화상통화나 음성통화와 �
 
 모든 참여자가 자신의 미디어 스트림을 나머지 피어들에게 보내고, 동시에 다른 나머지 참여자들의 미디어 스트림을 모두 전달받는다. 
 
-![출처: [[https://medium.com/pplink/1000명이서-실시간-커뮤니케이션을-하는-가장-효과적인-방법-ca039fbcaedb](https://medium.com/pplink/1000%EB%AA%85%EC%9D%B4%EC%84%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%ED%95%98%EB%8A%94-%EA%B0%80%EC%9E%A5-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9D%B8-%EB%B0%A9%EB%B2%95-ca039fbcaedb)](https://medium.com/pplink/1000%EB%AA%85%EC%9D%B4%EC%84%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%ED%95%98%EB%8A%94-%EA%B0%80%EC%9E%A5-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9D%B8-%EB%B0%A9%EB%B2%95-ca039fbcaedb)](https://prod-files-secure.s3.us-west-2.amazonaws.com/b15bb60d-c1d2-4de0-b86e-947d5adedb99/d4a9221d-7433-4195-8cc9-20a07939d6b4/image.png)
-
-출처: [[https://medium.com/pplink/1000명이서-실시간-커뮤니케이션을-하는-가장-효과적인-방법-ca039fbcaedb](https://medium.com/pplink/1000%EB%AA%85%EC%9D%B4%EC%84%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%ED%95%98%EB%8A%94-%EA%B0%80%EC%9E%A5-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9D%B8-%EB%B0%A9%EB%B2%95-ca039fbcaedb)](https://medium.com/pplink/1000%EB%AA%85%EC%9D%B4%EC%84%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%ED%95%98%EB%8A%94-%EA%B0%80%EC%9E%A5-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9D%B8-%EB%B0%A9%EB%B2%95-ca039fbcaedb)
+![출처: [https://medium.com/pplink/1000명이서-실시간-커뮤니케이션을-하는-가장-효과적인-방법-ca039fbcaedb](https://medium.com/pplink/1000%EB%AA%85%EC%9D%B4%EC%84%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%ED%95%98%EB%8A%94-%EA%B0%80%EC%9E%A5-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9D%B8-%EB%B0%A9%EB%B2%95-ca039fbcaedb)](https://github.com/user-attachments/assets/d90ddf74-a2a5-4bba-8b34-b894734913f6)
 
 - 장점
     - 비교적 비용이 적게 든다.
@@ -100,9 +87,7 @@ WebRTC에서 이루어지는 소통은 주로 화상통화나 음성통화와 �
 
 **중앙 서버를 통해 종단간 미디어 트래픽을 중계하는 중앙 서버 방식**이다. SFU 방식은 사용자들로부터 각각의 미디어 스트림을 받아 매 순간마다 선택적으로 전달하는 라우팅 머신 역할의 중간 서버를 둔다. 중간 서버에서는 별도의 미디어 가공 과정을 거치지 않고 그대로 각 사용자들에게 전달하며, 각 피어간 연결 할당·암호화 및 복호화 처리 비용 정도를 감수하고 있다.
 
-![출처: [[https://medium.com/pplink/1000명이서-실시간-커뮤니케이션을-하는-가장-효과적인-방법-ca039fbcaedb](https://medium.com/pplink/1000%EB%AA%85%EC%9D%B4%EC%84%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%ED%95%98%EB%8A%94-%EA%B0%80%EC%9E%A5-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9D%B8-%EB%B0%A9%EB%B2%95-ca039fbcaedb)](https://medium.com/pplink/1000%EB%AA%85%EC%9D%B4%EC%84%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%ED%95%98%EB%8A%94-%EA%B0%80%EC%9E%A5-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9D%B8-%EB%B0%A9%EB%B2%95-ca039fbcaedb)](https://prod-files-secure.s3.us-west-2.amazonaws.com/b15bb60d-c1d2-4de0-b86e-947d5adedb99/33995f2d-e9ae-48e0-b17d-347544362279/image.png)
-
-출처: [https://medium.com/pplink/1000명이서-실시간-커뮤니케이션을-하는-가장-효과적인-방법-ca039fbcaedb](https://medium.com/pplink/1000%EB%AA%85%EC%9D%B4%EC%84%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%ED%95%98%EB%8A%94-%EA%B0%80%EC%9E%A5-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9D%B8-%EB%B0%A9%EB%B2%95-ca039fbcaedb)
+![image](https://github.com/user-attachments/assets/068a1fd3-57f1-4a93-9cbc-c8419bf22555)
 
 비교적 서버에 부하가 적게 걸리고 지연시간 역시 낮기에 영상 방송과 같은 **1:N 스트리밍 서비스**, 혹은 조금 더 확장하여 **N:N 소통**에 폭넓게 사용되고 있다.
 
@@ -110,18 +95,14 @@ WebRTC에서 이루어지는 소통은 주로 화상통화나 음성통화와 �
 
 각 참여자의 미디어 스트림을 중앙 서버에 한꺼번에 모아 믹싱한 후, 그 결과물을 다시 각각의 참여자들에게 전달한다. 
 
-![출처: [https://medium.com/pplink/1000명이서-실시간-커뮤니케이션을-하는-가장-효과적인-방법-ca039fbcaedb](https://medium.com/pplink/1000%EB%AA%85%EC%9D%B4%EC%84%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%ED%95%98%EB%8A%94-%EA%B0%80%EC%9E%A5-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9D%B8-%EB%B0%A9%EB%B2%95-ca039fbcaedb)](https://prod-files-secure.s3.us-west-2.amazonaws.com/b15bb60d-c1d2-4de0-b86e-947d5adedb99/cbe3e36e-f775-4bb1-a81e-97308e3f2a3e/image.png)
+![image](https://github.com/user-attachments/assets/1c818ca5-7fad-4311-86bc-0aa55f5fdf91)
 
-출처: [https://medium.com/pplink/1000명이서-실시간-커뮤니케이션을-하는-가장-효과적인-방법-ca039fbcaedb](https://medium.com/pplink/1000%EB%AA%85%EC%9D%B4%EC%84%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%ED%95%98%EB%8A%94-%EA%B0%80%EC%9E%A5-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9D%B8-%EB%B0%A9%EB%B2%95-ca039fbcaedb)
 
 다수 참여자의 송출 미디어를 중앙 서버에서 열람해보고 혼합, 또는 가공하여 수신단으로 전달하는 방식이기에, **클라이언트 측 리소스 부담을 줄이고, 네트워크 대역폭을 절약**할 수 있지만, 중앙 서버의 리소스 사용이 크게 증가하며, 스트림 믹싱 과정에서 지연이 발생할 수 있다.
 
-<aside>
-💡
-
-**믹싱**: 여러 클라이언트의 비디오 스트림을 **하나의 통합된 비디오 스트림으로 결합하여 전송**하는 것. 좀 더 자세히 말하자면 "하나의 화면에서 여러 참가자의 비디오를 동시에 볼 수 있도록 레이아웃을 구성하여 전송"하는 방식.
-
-</aside>
+```
+믹싱: 여러 클라이언트의 비디오 스트림을 **하나의 통합된 비디오 스트림으로 결합하여 전송**하는 것. 좀 더 자세히 말하자면 "하나의 화면에서 여러 참가자의 비디오를 동시에 볼 수 있도록 레이아웃을 구성하여 전송"하는 방식.
+```
 
 # 참고
 
