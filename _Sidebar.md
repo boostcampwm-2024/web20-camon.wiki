@@ -29,7 +29,6 @@
 ### 📚 **학습 정리**
 - [[클라이언트 측의 렌더링 방식(SSR, CSR, ISR, SSG)]]
 - [[WebRTC란?]]
-- [[우리 서비스에서는 WebRTC가 어떤 과정을 거쳐서 동작할까?]]
 - [[자바스크립트 패키지 매니저(npm, yarn, pnpm)]]
 - [[shadcn/ui을 이용해 UI 개발 생산성 높이기]]
 - [[React 이벤트 핸들러 네이밍(on vs handle)]]
