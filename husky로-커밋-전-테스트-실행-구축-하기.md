@@ -5,7 +5,9 @@
 - test 파일을 unit 테스트와 e2e 테스트 모두 test 폴더 내에서 관리하기로 하였으므로 test 폴더 내에 config 폴더를 생성하여 unit, e2e config 파일을 생성해 주었습니다.
 - 각 config파일은 jest에서 어떤 파일을 test파일로 감지하여 실행할지를 나타내고 있습니다.
 - Unit과 e2e를 합쳐 한번에 모든 테스트가 돌아가도록 구현할 수 있었는데 혹시나 테스트를 따로 해야할 일이 생길수도 있다는 생각에 따로 생성 해주었습니다.
-- 수정 내용
+
+<details>
+<summary>수정 내용</summary>
     
     ```json
     // jest.config.json
@@ -74,7 +76,7 @@
       ]
     }
     ```
-    
+</details> 
 
 ### api서버 → package.json
 
