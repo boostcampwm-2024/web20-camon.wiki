@@ -38,7 +38,15 @@
 - [[실시간 채팅 구현: 인메모리 방식을 선택한 이유]]
 # 📝 기록
 ### 📚 **학습 정리**
-
+- [[WebRTC란?]]
+- [[자바스크립트 패키지 매니저(npm, yarn, pnpm)]]
+- [[shadcn/ui을 이용해 UI 개발 생산성 높이기]]
+- [[React 이벤트 핸들러 네이밍(on vs handle)]]
+- [[React-router-dom의 createBrowserRouter을 사용해보기]]
+- [[fetch vs axios]]
+- [[husky로 커밋 전 테스트 실행 구축 하기]]
+- [[Swagger를 적용해보자]]
+- [[FFmpeg에 대해서 알아보자]]
 ### 🤝 **회의록**
 - [[회의록 바로가기]]
 ### 🗒️ **데일리 스크럼**
