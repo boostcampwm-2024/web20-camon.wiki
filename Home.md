@@ -74,6 +74,7 @@
 - **해결**: BuildKit을 활성화하고 type=gha로 Docker 레이어 캐시를 저장 및 재사용하여 빌드 시간 단축  
   [[Git action에서 도커 이미지 빌드 시간을 단축시켜보자]]
 
+## 👨‍👩‍👧‍👦 팀원 소개
 <div align="center">
     <table>
         <tr>
