@@ -73,3 +73,34 @@
 - **문제**: GitHub Actions에서 Docker 이미지를 빌드하는 데 시간이 과도하게 소요됨
 - **해결**: BuildKit을 활성화하고 type=gha로 Docker 레이어 캐시를 저장 및 재사용하여 빌드 시간 단축  
   [[Git action에서 도커 이미지 빌드 시간을 단축시켜보자]]
+
+<div align="center">
+    <table>
+        <tr>
+            <td align="center">
+                <img src="https://github.com/g00hyun.png" width="120" height="120"><br>
+                <b>김광현</b><br>
+                [<a href="https://github.com/g00hyun">@g00hyun</a>]<br>
+                BE
+            </td>
+            <td align="center">
+                <img src="https://github.com/zero0205.png" width="120" height="120"><br>
+                <b>백지연</b><br>
+                [<a href="https://github.com/zero0205">@zero0205</a>]<br>
+                FE
+            </td>
+            <td align="center">
+                <img src="https://github.com/huiseon37.png" width="120" height="120"><br>
+                <b>전희선</b><br>
+                [<a href="https://github.com/huiseon37">@huiseon37</a>]<br>
+                BE
+            </td>
+            <td align="center">
+                <img src="https://github.com/seungheon123.png" width="120" height="120"><br>
+                <b>한승헌</b><br>
+                [<a href="https://github.com/seungheon123">@seungheon123</a>]<br>
+                BE
+            </td>
+        </tr>
+    </table>
+</div>
