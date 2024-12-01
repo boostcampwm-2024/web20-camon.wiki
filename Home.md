@@ -1,4 +1,6 @@
-# 📚 Wiki Home
+<div align="center">
+    <h1>Camon</h1>
+</div>
 
 # 👨‍👩‍👧‍👦 소개
 - [[프로젝트 소개]]
