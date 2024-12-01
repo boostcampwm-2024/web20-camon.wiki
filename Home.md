@@ -1,6 +1,6 @@
 <div align="center">
     <h1>Camon</h1>
-<h3>출석부 관리부터, 소통까지! 부담 없이 함께하는 네부캠 전용 온라인 캠퍼스<h3>
+    <img src="https://github.com/user-attachments/assets/5dbc8d2a-8819-43bf-9d5e-9fd9237c971d" width="800">
 </div>
 
 # 👨‍👩‍👧‍👦 소개
