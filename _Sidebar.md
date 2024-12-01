@@ -20,6 +20,9 @@
 - [[방송 송출 및 시청 구현]]
 - [[방송 송출 창을 새로운 창으로 띄우기]]
 - [[2개의 비디오 트랙을 하나로 합치기]]
+- [[Swagger를 적용해보자]]
+- [[husky로 커밋 전 테스트 실행 구축 하기]]
+
 ### 💥 **트러블 슈팅**
 - [[Mediasoup 포트 매핑 문제]]
 - [[Chrome 자동 재생이 안되는 문제]]
@@ -44,8 +47,6 @@
 - [[React 이벤트 핸들러 네이밍(on vs handle)]]
 - [[React-router-dom의 createBrowserRouter을 사용해보기]]
 - [[fetch vs axios]]
-- [[husky로 커밋 전 테스트 실행 구축 하기]]
-- [[Swagger를 적용해보자]]
 - [[FFmpeg에 대해서 알아보자]]
 - [[OAuth의 개념과 동작 원리]]
 
