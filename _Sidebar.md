@@ -1,11 +1,3 @@
-## 🌊 Flow
-- [[방송 송출 Flow]]
-- [[방송 종료 Flow]]
-- [[채팅 Flow]]
-<!--
-- [[썸네일 Flow]]
-- [[녹화 Flow]]
--->
 ## 🧑‍💻 **개발 일지**
 ### 📌 ALL
 - [[WebRTC와 Mediasoup을 선택한 이유]]
@@ -85,3 +77,12 @@
 ## 🚧 CI/CD
 - [[Backend Flow]]
 - [[Frontend Flow]]
+
+## 🌊 Flow
+- [[방송 송출 Flow]]
+- [[방송 종료 Flow]]
+- [[채팅 Flow]]
+<!--
+- [[썸네일 Flow]]
+- [[녹화 Flow]]
+-->
