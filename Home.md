@@ -2,15 +2,6 @@
     <h1>Camon</h1>
 </div>
 
-<div align="center">
-<h2>🌟 핵심 가치 🌟</h2>
-    <p>
-        💻 <b>부스트 캠프 출석 관리</b>&nbsp;&nbsp;|&nbsp;&nbsp;
-        🤝 <b>실시간 네트워킹</b>&nbsp;&nbsp;|&nbsp;&nbsp;
-        👥 <b>네부캠 All-in-One</b>
-    </p>
-</div>
-
 ## 우리 팀만의 강점, 팀 문화
 > 6주 간의 우리 팀만의 협업 방식을 한 눈에 보고 싶다면, **[[팀 문화 view All]]**
 
