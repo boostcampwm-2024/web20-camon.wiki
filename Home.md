@@ -19,6 +19,8 @@
 ## 🛠️핵심 개발 일지 
 > 핵심 개발 일지를 한 눈에 보고 싶다면, **[[핵심 개발 일지 view All]]**
 
+![image](https://github.com/user-attachments/assets/2d6b9d62-ca87-4459-977f-e2bfd7e2ebcb)
+
 <br>
 
 ## 💥트러블 슈팅
