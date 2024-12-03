@@ -120,7 +120,7 @@
 
 작성자 | 학습 정리
 :-- | :--
-광현 |  
+광현 | [[Mediasoup 기본 개념]] <br> [[DLTS와 Signaling]] <br> [[Tell, Don't Ask (TDA) 원칙이란]] <br> [[VPC(Virtual Private Cloud) 학습 정리]] <br> [[순환참조: A 서비스 ‐ B 서비스 vs. A 서비스 ‐ B 레포지토리]] <br> [[Dto 메서드 전략]]
 지연 | [[WebRTC란?]]<br>[[자바스크립트 패키지 매니저(npm, yarn, pnpm)]]<br>[[shadcn/ui을 이용해 UI 개발 생산성 높이기]]<br>[[React 이벤트 핸들러 네이밍(on vs handle)]]<br>[[React-router-dom의 createBrowserRouter을 사용해보기]]<br>[[fetch vs axios]]
 희선 | [[WebRTC에 대해서 알아보자]]<br>[[FFmpeg에 대해서 알아보자]]<br>[[OAuth의 개념과 동작 원리]]<br>[[모노레포와 터보레포란?]]
 승헌 | [[Mediasoup의 디자인]]<br>[[Mediasoup의 연결 방식에 대해서 알아보자]]<br>[[Logging]]<br>[[webRTC로 실시간 방송이 가능할까?]]
