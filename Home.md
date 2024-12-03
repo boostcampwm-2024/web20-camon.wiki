@@ -1,5 +1,5 @@
 <div align="center">
-    <h1>Camon</h1>
+    <img src="https://github.com/user-attachments/assets/b3d9e371-82a9-4423-9104-0ffcf322ae3a"><br>
     <p>
         Camon의 Wiki에 오신 것을 환영합니다!<br>
         여기에는 저희 팀이 프로젝트를 진행하면서 겪은 <b>문제 해결 과정</b>, <b>핵심 개발 일지</b>, <b>기술적 고민</b> 등을 기록하고 정리했습니다.<br>
