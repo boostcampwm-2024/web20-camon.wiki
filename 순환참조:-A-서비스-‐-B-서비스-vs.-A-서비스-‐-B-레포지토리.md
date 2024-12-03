@@ -18,7 +18,8 @@
 - **단점**: 재사용성 저하
 
 ## 개선된 아키텍처 제안
-![image](https://github.com/user-attachments/assets/d96fc5bb-d090-4365-afec-a31be20e1102)
+![image](https://github.com/user-attachments/assets/3cc25929-8a4c-4d7f-a81c-6fcd06788b3d)
+
 ### 계층형 서비스 구조
 1. **코어 서비스 계층**
     - 레포지토리 직접 접근
