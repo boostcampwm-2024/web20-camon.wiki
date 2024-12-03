@@ -1,8 +1,3 @@
-# MediaSoup 핵심 개념 정리
-
-> "WebRTC 기반 실시간 미디어 서버 MediaSoup의 구조와 동작 원리"
-> 
-
 ## 1. 핵심 구성 요소
 ![image](https://github.com/user-attachments/assets/b80d7d73-f1d0-436d-8114-11a960960af0)
 
