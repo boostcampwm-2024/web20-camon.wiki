@@ -122,7 +122,7 @@
 :-- | :--
 광현 |  
 지연 | [[WebRTC란?]]<br>[[자바스크립트 패키지 매니저(npm, yarn, pnpm)]]<br>[[shadcn/ui을 이용해 UI 개발 생산성 높이기]]<br>[[React 이벤트 핸들러 네이밍(on vs handle)]]<br>[[React-router-dom의 createBrowserRouter을 사용해보기]]<br>[[fetch vs axios]]
-희선 | [[FFmpeg에 대해서 알아보자]]<br>[[OAuth의 개념과 동작 원리]]
+희선 | [[FFmpeg에 대해서 알아보자]]<br>[[OAuth의 개념과 동작 원리]]<br>[[모노레포와 터보레포란?]]
 승헌 | [[Mediasoup의 디자인]]<br>[[Mediasoup의 연결 방식에 대해서 알아보자]]<br>[[Logging]]<br>[[webRTC로 실시간 방송이 가능할까?]]
 
 
