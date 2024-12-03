@@ -109,14 +109,16 @@
 
 # 학습 정리
 > 팀원 별 학습한 내용이 궁금하시다면, 아래 팀원 별 링크를 클릭하여 확인하세요.
-### J023_김광현
-- [[광현's 학습 정리 view All]]
-### J126_백지연
-- [[지연's 학습 정리 view All]]
-### J219_전희선
-- [[희선's 학습 정리 view All]]
-### J273_한승헌
-- [[승헌's 학습 정리 view All]]
+
+작성자 | 학습 정리
+:-- | :--
+광현 |  
+지연 | [[WebRTC란?]]<br>[[자바스크립트 패키지 매니저(npm, yarn, pnpm)]]<br>[[shadcn/ui을 이용해 UI 개발 생산성 높이기]]<br>[[React 이벤트 핸들러 네이밍(on vs handle)]]<br>[[React-router-dom의 createBrowserRouter을 사용해보기]]<br>[[fetch vs axios]]
+희선 | [[FFmpeg에 대해서 알아보자]]<br>[[OAuth의 개념과 동작 원리]]
+승헌 | [[Mediasoup의 디자인]]<br>[[Mediasoup의 연결 방식에 대해서 알아보자]]<br>[[Logging]]<br>[[webRTC로 실시간 방송이 가능할까?]]
+
+
+<!-- notionvc: bc65ec30-1078-41f9-9efb-f1845039e98f -->
 
 <div align="right">
   
