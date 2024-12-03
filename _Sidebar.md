@@ -38,7 +38,7 @@
 ### 📌 김광현
 - [[Mediasoup 기본 개념]]
 - [[DLTS와 Signaling]]
-- [[TDA 원칙이란]]
+- [[Tell, Don't Ask (TDA) 원칙이란]]
 - [[VPC(Virtual Private Cloud) 학습 정리]]
 - [[순환참조: A 서비스 - B 서비스 vs. A 서비스 - B 레포지토리]]
 - [[Dto 메서드 전략]]
