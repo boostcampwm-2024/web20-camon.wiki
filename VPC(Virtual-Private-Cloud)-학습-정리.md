@@ -70,3 +70,6 @@
 - DNS 서버 용
 - 미래 사용 예약
 - 네트워크 브로드캐스트 주소 (마지막 IP)
+
+## 참고 자료
+- https://www.youtube.com/watch?v=WY2xoIClOFA&list=PLfth0bK2MgIan-SzGpHIbfnCnjj583K2m&index=17
