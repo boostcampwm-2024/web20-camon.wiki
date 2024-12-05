@@ -53,3 +53,6 @@
 - CPU 사용량 기반 스케줄링을 통해 효율적으로 리소스를 사용하며, 서비스 확장에도 유연하게 대처.
 
 <img width="385" alt="image" src="https://github.com/user-attachments/assets/565d47c4-5247-4b2f-bed1-e2029242a6f3">
+
+
+[PR 바로가기](https://github.com/boostcampwm-2024/web20-camon/pull/373)
