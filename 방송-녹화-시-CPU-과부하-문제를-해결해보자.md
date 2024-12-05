@@ -1,4 +1,4 @@
-# 약 10명 정도의 사용자가 방송 송출
+# 사용자가 방송 송출
 <img width="400" alt="Pasted image 20241205115213" src="https://github.com/user-attachments/assets/6a800909-5a80-49f6-982e-d3fa72c4bf4c">
 
 # 방송 송출하면서 녹화 진행
