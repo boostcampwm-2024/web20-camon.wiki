@@ -132,4 +132,4 @@ networks:
 <img width="868" alt="스크린샷 2024-12-03 01 00 18" src="https://github.com/user-attachments/assets/6d0c4017-9cd5-48d6-964c-ff0827906a7e">
 
 ### 관련 PR
-- https://github.com/boostcampwm-2024/web20-camon/issues/279
+- https://github.com/boostcampwm-2024/web20-camon/pull/280
