@@ -130,3 +130,6 @@ networks:
 - Media와 Record 서버 간 통신은 포트 매핑 없이 내부 네트워크를 통해 처리되므로, **메모리 사용량을 약 30% 이상 감소**시키는 성과를 얻었다
 
 <img width="868" alt="스크린샷 2024-12-03 01 00 18" src="https://github.com/user-attachments/assets/6d0c4017-9cd5-48d6-964c-ff0827906a7e">
+
+### 관련 PR
+- https://github.com/boostcampwm-2024/web20-camon/issues/279
